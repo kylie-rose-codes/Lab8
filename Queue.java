@@ -74,5 +74,16 @@ public class Queue<E> implements QueueInterface<E>
         return value;
     }
     
-    
+    public String toString(){
+        String result = "";
+        Node<E> current = head;
+        while(current != null){
+            result += current.value;
+            if(current.next != null){
+                result += " ";
+            }
+            current = current.next;
+        }
+        return result;
+    }
 }
