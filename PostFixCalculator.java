@@ -14,8 +14,7 @@ public class PostFixCalculator
         while (!expression.equalsIgnoreCase("done")){
             Stack<Double> stack = new Stack<>();
             String[] tokens = expression.split(" ");
-            for (String token : tokens)
-            {
+            for (String token : tokens){
                 if (token.equals("+")){
                     double b = stack.pop();
                     double a = stack.pop();
@@ -40,7 +39,7 @@ public class PostFixCalculator
                     stack.push(Double.parseDouble(token));
                 }
             }
-            System.out.println("Result: " + stack.pop());
+            System.out.println(" The expression " + expression + "evaluates to " + stack.pop());
             System.out.println("\nPress Enter to continue");
             keyboard.nextLine();
             for (int i = 0; i < 50; i++){
