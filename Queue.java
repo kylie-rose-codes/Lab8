@@ -58,4 +58,21 @@ public class Queue<E> implements QueueInterface<E>
         tail = null;
     }
     
+    public E dequeue(){
+        if(isEmpty()){
+            return null;
+        }
+        E value = head.value;
+        if(head == tail){
+            head = null;
+            tail = null;
+        }
+        else{
+            head = head.next;
+            head.previous = null;
+        }
+        return value;
+    }
+    
+    
 }
