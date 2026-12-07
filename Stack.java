@@ -26,12 +26,11 @@ public class Stack<E> implements StackInterface<E>
     }
 
     //add the required methods here
-    @Override
+
     public void push (E element){
         head = new Node<E>(element, head);
     }
 
-    @Override
     public E pop(){
         if (isEmpty()){
             return null;
@@ -41,7 +40,6 @@ public class Stack<E> implements StackInterface<E>
         return value;
     }
 
-    @Override
     public E peek(){
         if (isEmpty()){
             return null;
@@ -49,16 +47,14 @@ public class Stack<E> implements StackInterface<E>
         return head.value;
     }
 
-    @Override
     public boolean isEmpty(){
         return head == null;
     }
 
-    @Override
     public void clear(){
         head = null;
     }
-    
+
     public int search(Object obj){
         Node<E> current = head;
         int count = 1;
@@ -73,7 +69,7 @@ public class Stack<E> implements StackInterface<E>
         }
         return position;
     }
-    
+
     @Override
     public String toString(){
         String result = "";
